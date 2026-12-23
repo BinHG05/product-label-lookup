@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "source_metadata": {
+    "source_file": "demo_e2e_import.pdf",
+    "source_sha256": "e2e-synthetic-sha256",
+    "extracted_at": "2026-01-01T00:00:00Z",
+    "total_pages": 4,
+    "parser_version": "1.0.0",
+    "is_synthetic_sample": false
+  },
+  "section_notes": [
+    {
+      "roman": "I",
+      "title": "DEMO DRINKS - 2 NHÓM",
+      "macro_category": "Đồ uống",
+      "note": "Ưu tiên (1) -> (2). Không match \"sữa\" đứng một mình.",
+      "source_page": 1
+    }
+  ],
+  "labels": [
+    {
+      "label_id": "E2E_COFFEE",
+      "stt_raw": "1",
+      "macro_category": "Đồ uống",
+      "macro_category_raw": "Đồ uống",
+      "canonical_name": "Cà phê E2E",
+      "representative_products": ["Cà phê sữa đá", "Bạc xỉu nóng", "Latte hạnh nhân"],
+      "representative_products_raw": "Cà phê sữa đá, Bạc xỉu nóng, Latte hạnh nhân",
+      "extraction_rule": "Ưu tiên (1): Nhận diện đồ uống cà phê.",
+      "source_pages": [1],
+      "section_roman": "I"
+    },
+    {
+      "label_id": "E2E_CLEANSER",
+      "stt_raw": "2",
+      "macro_category": "Chăm sóc cá nhân",
+      "macro_category_raw": "Chăm sóc cá nhân",
+      "canonical_name": "Sữa rửa mặt E2E",
+      "representative_products": ["Sữa rửa mặt tạo bọt", "Gel rửa mặt dịu nhẹ"],
+      "representative_products_raw": "Sữa rửa mặt tạo bọt, Gel rửa mặt dịu nhẹ",
+      "extraction_rule": "Ưu tiên (2): Gộp sữa/gel rửa mặt. Không nhận \"sữa\" đứng một mình.",
+      "source_pages": [3],
+      "section_roman": "III"
+    }
+  ]
+}
