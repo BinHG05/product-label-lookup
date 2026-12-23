@@ -76,4 +76,4 @@ Build a **privacy-first, offline-capable Product Label Lookup web application** 
 - [x] Phase B: Browser search engine (`normalize`, `similarity`, `rules`, `searchEngine`)
 - [x] Phase C: Vietnamese React UI + IndexedDB + PDF viewer + Compare + Case History + Excel/CSV/JSON
 - [x] Phase D: Unit tests, synthetic benchmark (Recall@3/5, MRR), local private fixture test (19/19 Vitest passed), E2E browser test (Playwright passed), bundle/network security check (0 leaks, 0 outbound requests)
-- [ ] Phase E: Deploy generic app, verify live URL, complete `README.md` and final report
+- [x] Phase E: Deploy generic app, verify live URL (`https://binhg05.github.io/product-label-lookup/`), complete `README.md` and final report

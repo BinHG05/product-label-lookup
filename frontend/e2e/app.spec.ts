@@ -8,6 +8,8 @@ const __dirname = path.dirname(__filename);
 const FIXTURE_JSON = path.resolve(__dirname, 'fixtures/demo_taxonomy.json');
 const FIXTURE_PDF = path.resolve(__dirname, 'fixtures/demo_taxonomy.pdf');
 const SHOT_DIR = process.env.CAPTURE_SCREENSHOT_DIR || '';
+const TARGET_URL = process.env.TARGET_URL || 'http://127.0.0.1:4173';
+const TARGET_ORIGIN = new URL(TARGET_URL).origin;
 
 test('full local workflow: import JSON/PDF, search, PDF page jump, log case, export Excel, reload, wipe, zero external network', async ({
   page,
@@ -16,8 +18,7 @@ test('full local workflow: import JSON/PDF, search, PDF page jump, log case, exp
   page.on('request', (req) => {
     const url = req.url();
     if (
-      !url.startsWith('http://127.0.0.1:4173') &&
-      !url.startsWith('http://localhost:4173') &&
+      !url.startsWith(TARGET_ORIGIN) &&
       !url.startsWith('blob:') &&
       !url.startsWith('data:')
     ) {
@@ -26,7 +27,7 @@ test('full local workflow: import JSON/PDF, search, PDF page jump, log case, exp
   });
 
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('http://127.0.0.1:4173');
+  await page.goto(TARGET_URL);
 
   // 1. Verify privacy indicator and initial synthetic sample loaded
   await expect(page.getByTestId('privacy-indicator')).toContainText('100% cục bộ');
